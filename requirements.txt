@@ -4,3 +4,4 @@ numpy
 gspread
 google-auth
 jpholiday
+certifi>=2026.10.19
